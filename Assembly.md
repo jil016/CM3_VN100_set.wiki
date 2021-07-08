@@ -41,7 +41,14 @@ This repository helps with setup your own stereo-IMU sensor set.
 
 
 
+- micro USB3 to USB3 Cables
+
+  - Quantity: 2
+
+    
+
 - Camera cables with JST connector
+  
   - MODEL: ACC-01-3013: 9 PINS, 0.15M GPIO CABLE, JST CONNECTOR
   - Quantity: 2
   - [Link](https://www.flir.com/products/jst-connector/?model=ACC-01-3013)
@@ -51,18 +58,13 @@ This repository helps with setup your own stereo-IMU sensor set.
 
 
 - VN-100 Rugged Pigtail Cable, VN-C100-0610
-  - This cable can expose all pins.
-  - To purchase this, you may need to request it via email. Send email to  support@vectornav.com for assistance.
+  - Exposes all 10 pins.
+  - Contact  support@vectornav.com for purchase.
   - Quantity: 1
 
 <img src="images/IMG_0141.jpeg" alt="IMG_0141" style="zoom:7%;" />
 
 <img src="images/IMG_0142.jpeg" alt="IMG_0142" style="zoom:7%;" />
-
-
-
-- micro USB3 to USB3 Cables
-  - Quantity: 2
 
 
 
@@ -76,11 +78,11 @@ This repository helps with setup your own stereo-IMU sensor set.
 
 - Mounting screws for cameras
 
-  - M2 screws and nuts
+  - M2 screws
 
   
 
-- Common wires & Equipments for soldering
+- Wires & Equipments for soldering
 
 
 
@@ -89,7 +91,7 @@ This repository helps with setup your own stereo-IMU sensor set.
 #### Optional 
 
 - CS to M12 Microlens Adapter
-  - Needed when you don't want to remove the camera case.
+  - Don't need to remove the camera case.
   - You may need lens focus rings as well
   - Quantity: 2
   - [Link](https://www.flir.com/products/cs-to-m12-microlens-adapter/)
@@ -106,7 +108,7 @@ This repository helps with setup your own stereo-IMU sensor set.
 
 
 
-## 2. 3D print your sensor frame
+## 2. Sensor frame
 
 <img src="images/IMG_0178.jpg" alt="IMG_0178" style="zoom:10%;" />
 
@@ -114,41 +116,38 @@ This repository helps with setup your own stereo-IMU sensor set.
 
 ## 3. Assembly
 
-### 3.1 Camera
-
 | Steps                                                        |                            Photos                            |
 | ------------------------------------------------------------ | :----------------------------------------------------------: |
 | 1. Remove the outer case, <br>and split the 2 PCB boards carefully | <img src="images/IMG_0146.jpeg" alt="IMG_0146" style="zoom:10%;" /> |
-| 2.                                                           | <img src="images/IMG_0147.jpeg" alt="IMG_0147" style="zoom:10%;" /> |
-|                                                              | <img src="images/IMG_0149.jpeg" alt="IMG_0149" style="zoom:8%;" /> |
-|                                                              | <img src="images/IMG_0150.jpeg" alt="IMG_0150" style="zoom:10%;" /> |
-|                                                              | <img src="images/IMG_0153.jpeg" alt="IMG_0153" style="zoom:8%;" /> |
+| 2. Remove 2 mounting screws. <br>*Push hard to break the screw glue. | <img src="images/IMG_0147.jpeg" alt="IMG_0147" style="zoom:10%;" /> |
+| 3. Remove the lens mount                                     | <img src="images/IMG_0149.jpeg" alt="IMG_0149" style="zoom:8%;" /> |
+| 4. Install S Mount (M12) Lens Holder & Lens                  | <img src="images/IMG_0150.jpeg" alt="IMG_0150" style="zoom:10%;" /> |
+| 5. Assembly                                                  | <img src="images/IMG_0153.jpeg" alt="IMG_0153" style="zoom:8%;" /> |
+
+
+
+## 4. Cables
+
+### 4.1 Connection
+
+ <img src="images/diagram.png" alt="diagram" style="zoom:100%;" />
 
 
 
 
 
+4.2 VN100 Pigtail Cable
+
+<img src="images/IMU_cable_1.png" alt="IMU_cable_1" style="zoom:80%;" />
+
+<img src="images/IMU_cable_2.png" alt="IMU_cable_2" style="zoom:60%;" />
+
+<img src="images/IMG_0142.jpeg" alt="IMG_0142" style="zoom:7%;" />
 
 
 
 
 
+4.4 Chameleon3 GPIO Cable
 
-
-
-
-
-
-
-### 3.2 Cable 
-
-
-
-### 3.3 Overview
-
- 
-
-
-
-
-
+<img src="images/GPIO.png" alt="GPIO" style="zoom:100%;" />
