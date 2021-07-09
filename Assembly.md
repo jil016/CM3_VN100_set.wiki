@@ -11,7 +11,7 @@ This repository helps with setup your own stereo-IMU sensor set.
   - Quantity: 2
   - [Link](https://www.flir.com/products/chameleon3-usb3/?model=CM3-U3-13Y3M-CS)
 
-<img src="images/IMG_0135.jpeg" alt="IMG_0135" style="zoom:10%;" />
+<img src="images/IMG_0135.jpeg" alt="IMG_0135" width=40% height=40% />
 
 
 
@@ -19,7 +19,7 @@ This repository helps with setup your own stereo-IMU sensor set.
   - Quantity: 1
   - [Link](https://www.vectornav.com/products/vn-100)
 
-<img src="images/IMG_0140.jpeg" alt="IMG_0140" style="zoom:10%;" />
+<img src="images/IMG_0140.jpeg" alt="IMG_0140" width=40% height=40% />
 
 
 
@@ -28,7 +28,7 @@ This repository helps with setup your own stereo-IMU sensor set.
   - Quantity: 2
   - [Link](https://www.bhphotovideo.com/c/product/1285744-REG/arecont_vision_mpm2_8a_2_8mm_1_2_5_f1_8_m12_mount.html)
 
-<img src="images/IMG_0136.jpeg" alt="IMG_0136" style="zoom:10%;" />
+<img src="images/IMG_0136.jpeg" alt="IMG_0136" width=40% height=40% />
 
 
 
@@ -37,7 +37,7 @@ This repository helps with setup your own stereo-IMU sensor set.
   - Quantity: 2
   - [Link](https://www.flir.com/products/s-mount-m12-lens-holder/?model=ACC-01-5007)
 
-<img src="images/IMG_0137.jpeg" alt="IMG_0137" style="zoom:10%;" />
+<img src="images/IMG_0137.jpeg" alt="IMG_0137" width=40% height=40% />
 
 
 
@@ -53,7 +53,7 @@ This repository helps with setup your own stereo-IMU sensor set.
   - Quantity: 2
   - [Link](https://www.flir.com/products/jst-connector/?model=ACC-01-3013)
 
-<img src="images/IMG_0139.jpeg" alt="IMG_0139" style="zoom:10%;" />
+<img src="images/IMG_0139.jpeg" alt="IMG_0139" width=40% height=40% />
 
 
 
@@ -62,9 +62,9 @@ This repository helps with setup your own stereo-IMU sensor set.
   - Contact  support@vectornav.com for purchase.
   - Quantity: 1
 
-<img src="images/IMG_0141.jpeg" alt="IMG_0141" style="zoom:7%;" />
+<img src="images/IMG_0141.jpeg" alt="IMG_0141" width=20% height=20% />
 
-<img src="images/IMG_0142.jpeg" alt="IMG_0142" style="zoom:7%;" />
+<img src="images/IMG_0142.jpeg" alt="IMG_0142" width=20% height=20% />
 
 
 
@@ -74,7 +74,9 @@ This repository helps with setup your own stereo-IMU sensor set.
 
   - Quantity: 1
 
-    
+    <img src="images/USBTTL.jpg" alt="USBTTL" width=30% height=30% />
+
+  
 
 - Mounting screws for cameras
 
@@ -116,13 +118,13 @@ This repository helps with setup your own stereo-IMU sensor set.
 
 ## 3. Assembly
 
-| Steps                                                        |                            Photos                            |
-| ------------------------------------------------------------ | :----------------------------------------------------------: |
-| 1. Remove the outer case, <br>and split the 2 PCB boards carefully | <img src="images/IMG_0146.jpeg" alt="IMG_0146" style="zoom:10%;" /> |
-| 2. Remove 2 mounting screws. <br>*Push hard to break the screw glue. | <img src="images/IMG_0147.jpeg" alt="IMG_0147" style="zoom:10%;" /> |
-| 3. Remove the lens mount                                     | <img src="images/IMG_0149.jpeg" alt="IMG_0149" style="zoom:8%;" /> |
-| 4. Install S Mount (M12) Lens Holder & Lens                  | <img src="images/IMG_0150.jpeg" alt="IMG_0150" style="zoom:10%;" /> |
-| 5. Assembly                                                  | <img src="images/IMG_0153.jpeg" alt="IMG_0153" style="zoom:8%;" /> |
+
+
+| <img src="images/IMG_0146.jpeg" alt="IMG_0146" width=60% height=60% /> | <img src="images/IMG_0147.jpeg" alt="IMG_0147" width=60% height=60% /> | <img src="images/IMG_0149.jpeg" alt="IMG_0149" width=50% height=50% /> |
+| :----------------------------------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: |
+| 1. Remove the outer case, <br/>and split the 2 PCB boards carefully | 2. Remove 2 mounting screws. <br/>*Push hard to break the screw glue. |                   3. Remove the lens mount                   |
+| <img src="images/IMG_0150.jpeg" alt="IMG_0150" width=60% height=60% /> | <img src="images/IMG_0153.jpeg" alt="IMG_0153" width=50% height=50% /> |                                                              |
+|         4. Install S Mount (M12) Lens Holder & Lens          |                         5. Assembly                          |                                                              |
 
 
 
@@ -130,24 +132,24 @@ This repository helps with setup your own stereo-IMU sensor set.
 
 ### 4.1 Connection
 
- <img src="images/diagram.png" alt="diagram" style="zoom:100%;" />
+ <img src="images/diagram.png" alt="diagram"  width=80% height=80% />
 
 
 
 
 
-4.2 VN100 Pigtail Cable
+### 4.2 VN100 Pigtail Cable
 
-<img src="images/IMU_cable_1.png" alt="IMU_cable_1" style="zoom:80%;" />
+<img src="images/IMU_cable_1.png" alt="IMU_cable_1"  width=50% height=50% />
 
-<img src="images/IMU_cable_2.png" alt="IMU_cable_2" style="zoom:60%;" />
+<img src="images/IMU_cable_2.png" alt="IMU_cable_2" width=50% height=50% />
 
-<img src="images/IMG_0142.jpeg" alt="IMG_0142" style="zoom:7%;" />
-
-
+<img src="images/IMG_0142.jpeg" alt="IMG_0142_"  width=20% height=20% />
 
 
 
-4.4 Chameleon3 GPIO Cable
 
-<img src="images/GPIO.png" alt="GPIO" style="zoom:100%;" />
+
+### 4.3 Chameleon3 GPIO Cable
+
+<img src="images/GPIO.png" alt="GPIO"  width=80% height=80% />
