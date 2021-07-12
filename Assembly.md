@@ -120,11 +120,11 @@ This repository helps with setup your own stereo-IMU sensor set.
 
 
 
-| <img src="images/IMG_0146.jpeg" alt="IMG_0146" width=60% height=60% /> | <img src="images/IMG_0147.jpeg" alt="IMG_0147" width=60% height=60% /> | <img src="images/IMG_0149.jpeg" alt="IMG_0149" width=50% height=50% /> |
-| :----------------------------------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: |
-| 1. Remove the outer case, <br/>and split the 2 PCB boards carefully | 2. Remove 2 mounting screws. <br/>*Push hard to break the screw glue. |                   3. Remove the lens mount                   |
-| <img src="images/IMG_0150.jpeg" alt="IMG_0150" width=60% height=60% /> | <img src="images/IMG_0153.jpeg" alt="IMG_0153" width=50% height=50% /> |                                                              |
-|         4. Install S Mount (M12) Lens Holder & Lens          |                         5. Assembly                          |                                                              |
+| <img src="images/IMG_0146.jpeg" alt="IMG_0146" width=250 />  |  <img src="images/IMG_0147.jpeg" alt="IMG_0147" width=250/>  | <img src="images/IMG_0149.jpeg" alt="IMG_0149" width=250 /> |
+| :----------------------------------------------------------: | :----------------------------------------------------------: | :---------------------------------------------------------: |
+| 1. Remove the outer case, <br/>and split the 2 PCB boards carefully | 2. Remove 2 mounting screws. <br/>*Push hard to break the screw glue. |                  3. Remove the lens mount                   |
+| <img src="images/IMG_0150.jpeg" alt="IMG_0150" width=250 />  | <img src="images/IMG_0153.jpeg" alt="IMG_0153" width=250 />  |                                                             |
+|         4. Install S Mount (M12) Lens Holder & Lens          |                         5. Assembly                          |                                                             |
 
 
 
